@@ -41,7 +41,7 @@ group :development, :test do
   gem 'factory_bot_rails', '~> 6.4', '>= 6.4.4'
   gem 'faker', '~> 2.18'
   gem 'database_cleaner-active_record', '~> 2.1'
-  gem 'shoulda-matchers', '~> 5.0'
+  gem 'shoulda-matchers', '~> 6.5'
   gem 'rubocop', require: false
   gem 'rubocop-rspec', require: false
 
