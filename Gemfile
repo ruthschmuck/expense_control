@@ -39,7 +39,7 @@ group :development, :test do
   gem 'dotenv-rails', '~> 3.1', '>= 3.1.8'
   gem 'rspec-rails', '~> 7.0.0'
   gem 'factory_bot_rails', '~> 6.4', '>= 6.4.4'
-  gem 'faker', '~> 2.18'
+  gem 'faker', '~> 3.5'
   gem 'database_cleaner-active_record', '~> 2.1'
   gem 'shoulda-matchers', '~> 5.0'
   gem 'rubocop', require: false
